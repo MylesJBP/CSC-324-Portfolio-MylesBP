@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Posts on Myles CSC324 Portfolio :&gt;</title>
+		<link>http://localhost:1313/posts/</link>
+		<description>Recent content in Posts on Myles CSC324 Portfolio :&gt;</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 28 Oct 2026 21:45:50 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Self Learning Competency</title>
+				<link>http://localhost:1313/posts/self-learning-competency/</link>
+				<pubDate>Wed, 28 Oct 2026 21:45:50 -0500</pubDate>
+				<guid>http://localhost:1313/posts/self-learning-competency/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Prototyping Competency</title>
+				<link>http://localhost:1313/posts/prototyping-competency/</link>
+				<pubDate>Wed, 28 Oct 2026 21:44:59 -0500</pubDate>
+				<guid>http://localhost:1313/posts/prototyping-competency/</guid>
+				<description>&lt;p&gt;Design Competency&lt;/p&gt;&#xA;&lt;p&gt;Prototyping: Identify relevant artifacts from the human-centered design process that address the following points.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;What design questions did your intend to answer with your prototype(s).&lt;/li&gt;&#xA;&lt;li&gt;How did you design your prototype(s) and subsequent user studies to address these questions?&lt;/li&gt;&#xA;&lt;li&gt;What answers to your design questions did your efforts unveil?&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Ideation Competency</title>
+				<link>http://localhost:1313/posts/ideation-competency/</link>
+				<pubDate>Wed, 28 Oct 2026 21:43:49 -0500</pubDate>
+				<guid>http://localhost:1313/posts/ideation-competency/</guid>
+				<description>&lt;p&gt;Design Competency&lt;/p&gt;&#xA;&lt;h1 id=&#34;competency-questions&#34;&gt;Competency Questions&lt;/h1&gt;&#xA;&lt;p&gt;Needfinding: Identify relevant artifacts from the human-centered design process that address the following points.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;What techniques did you employ to discover users’ needs?&lt;/li&gt;&#xA;&lt;li&gt;What did you learn about users’ needs from this process that you did not know beforehand?&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Needfinding Competency</title>
+				<link>http://localhost:1313/posts/needfinding-competency/</link>
+				<pubDate>Wed, 28 Oct 2026 13:54:50 -0500</pubDate>
+				<guid>http://localhost:1313/posts/needfinding-competency/</guid>
+				<description>&lt;p&gt;Design Competency&lt;/p&gt;&#xA;&lt;h1 id=&#34;competency-questions&#34;&gt;Competency Questions&lt;/h1&gt;&#xA;&lt;p&gt;Identify relevant artifacts from the human-centered design process that address the following points.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;What techniques did you employ to discover users’ needs?&lt;/li&gt;&#xA;&lt;li&gt;What did you learn about users’ needs from this process that you did not know beforehand?&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

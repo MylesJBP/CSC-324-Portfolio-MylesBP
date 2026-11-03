@@ -1,0 +1,4 @@
+baseURL = 'https://myles-csc324-portfolio.org/'
+locale = 'en-us'
+title = 'Myles CSC324 Portfolio :>'
+theme = 'mana'
