@@ -46,4 +46,4 @@ Highlights the need for real-time updating of data
 
 
 - What did you learn about users’ needs from this process that you did not know beforehand?
-From creating a persona, I learned that I should take into consideration individuals who 
+From creating a persona, I learned the prominance of the HSSC as a study spcae for students across campus and the prefernce for north-side rooms within the building. The persona also made me reflect on how HSSC rooms are used for various other social activities other than doing HW such as watching movies, playing games, and hosting club activities. The worlds worst idea brainstorming activity enforced the ideas that we need our application to quickly update displayed reservation information as the status of rooms change, need to make sure QR codes are visible/accessable from ourside of rooms, and make sure that any systems do not disrupt existing campus architecture. Together, this information provided useful design tips that will be applied to our final product.
