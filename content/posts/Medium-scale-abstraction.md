@@ -15,4 +15,5 @@ The code is formatted as a class that allows users to create an object by inputt
 - What purpose does this abstraction serve in your larger program?
 Thus, through this setup, the functions can interact with test databases without disrupting the primary database. It also prevents the need for connection information to be hard-coded as connection information is provided in the command-line when running the program. This ensures databse information security. By creating objects, other application that interact with the databse are able to easily organize their variables/objects such that they know what database is being manipulated using the queries.
 
-Link to file in question for repo:
+Link to abstractQueries File in Repository:
+https://github.com/grinnell-csc324-fall-2026/room-reserve/blob/main/db/src/abstractQueries.py

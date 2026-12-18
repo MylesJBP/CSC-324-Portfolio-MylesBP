@@ -15,4 +15,5 @@ The database testing suite performs integration tests with a self-contained test
 - For code that is not covered by tests, why did you not cover them?
 Code for migrate.py, schema.sql, queries.py, and rooms_list.py  are not tested because their purposes were to setup the SQLite and MySQL databases and therefore are not going to be re-used. They exist in the code-base for artifact purposes but do not need to be actively tested beecause they are not actively used by the program. seed.py only has 97% coverage because it does not test the re-seeding of the main database because doing so would reset the entire database setup for the project.
 
-Link to files in question in repo:
+Link to Testing Files in Repository:
+https://github.com/grinnell-csc324-fall-2026/room-reserve/tree/main/db/tests
